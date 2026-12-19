@@ -1,4 +1,4 @@
-# Francesco Pio Cirillo
+# Francesco Pio Cirillo 🛰️
 
 **AI Engineer at e-GEOS** | **M.Sc. in Computer Engineering** | **Iliadship Alum**
 
@@ -62,4 +62,3 @@ Open, structured university notes written in Italian for students and practition
 
 - **X:** [@francescopio_c](https://x.com/francescopio_c) (build-in-public updates, benchmarks, and AI engineering notes)
 - **LinkedIn:** [francescopiocirillo](https://www.linkedin.com/in/francescopiocirillo/)
-- **Email:** francescopiocirillo.c@gmail.com
